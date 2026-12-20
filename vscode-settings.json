@@ -1,0 +1,9 @@
+{
+  "workbench.colorCustomizations": {
+    "editorGroup.border": "#000000",
+    "tab.activeBackground": "#0066FF",
+    "tab.activeForeground": "#FFFFFF",
+    "tab.unfocusedActiveBackground": "#CCE0FF",
+    "tab.unfocusedActiveForeground": "#000000"
+  }
+}
